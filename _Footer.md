@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-//
+<!--
 <style>
 <br>
 .footer {
@@ -15,7 +15,7 @@
 }
 </br>
 </style>
-//
+-->
 </head>
 <body>
 
