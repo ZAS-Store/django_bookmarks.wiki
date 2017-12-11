@@ -2,6 +2,7 @@
 <html>
 <head>
 <style>
+<br>
 .footer {
    position: fixed;
    left: 0;
@@ -11,6 +12,7 @@
    color: white;
    text-align: center;
 }
+</br>
 </style>
 </head>
 <body>
