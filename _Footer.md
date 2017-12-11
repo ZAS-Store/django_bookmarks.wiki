@@ -17,7 +17,7 @@
 </head>
 <body>
 
-<h2>Fixed/Sticky Footer Example</h2>
+<h2>We are on the way to Python, frameworks and all kinds of web technologies</h2>
 <p>(R) ZASBRI- a Tech designing company</p>
 
 <div class="footer">
